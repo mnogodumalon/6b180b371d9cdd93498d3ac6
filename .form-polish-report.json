@@ -1,0 +1,35 @@
+{
+  "entities": {
+    "Lehrkräfte": {
+      "placeholders_set": 3,
+      "defaults_keys": [
+        "aktiv"
+      ],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten ohne numerische Felder, daher keine Formeln; Lehrkräfte sind standardmäßig aktiv."
+    },
+    "Probestundenzeiten": {
+      "placeholders_set": 3,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten ohne numerische Felder, daher keine Formeln oder Standardwerte."
+    },
+    "Schulferien und Feiertage": {
+      "placeholders_set": 3,
+      "defaults_keys": [
+        "startdatum",
+        "enddatum"
+      ],
+      "computed_keys": [
+        "_ferien_dauer_tage"
+      ],
+      "reason": "Von/Bis bilden ein Datumspaar, daher wird die Dauer in Tagen als virtuelle Zusammenfassung berechnet; es gibt kein Preisfeld."
+    },
+    "Probestunden buchen": {
+      "placeholders_set": 9,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Keine Formeln, da es nur Stammdaten und einen Termin ohne numerische Felder oder Datumspaar gibt."
+    }
+  }
+}

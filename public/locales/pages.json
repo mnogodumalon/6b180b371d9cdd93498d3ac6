@@ -1,0 +1,41 @@
+{
+  "pages": {
+    "en": {
+      "Alle": "All",
+      "Alle vergangenen Probestunden sind markiert.": "All past trial lessons are marked.",
+      "Die Probestunde liegt noch in der Zukunft — sie kann erst danach markiert werden.": "The trial lesson is still in the future — it can only be marked afterwards.",
+      "Diese Probestunde ist bereits vollständig markiert.": "This trial lesson is already fully marked.",
+      "Diese Woche": "This week",
+      "Es sind keine kommenden Ferien oder Feiertage eingetragen — ohne sie werden Termine an freien Tagen angeboten.": "No upcoming holidays or public holidays entered — without them, appointments will be offered on days off.",
+      "Ferien / Feiertag": "Holiday / Public holiday",
+      "Ferien eintragen": "Add holidays",
+      "Hat stattgefunden": "Took place",
+      "Heute": "Today",
+      "Heute keine Probestunden — bei {0} fehlt noch die Rückmeldung, ob die Stunde stattgefunden hat.": "No trial lessons today — {0} still needs feedback on whether the lesson took place.",
+      "Heute {0} — alles abgehakt.": "Today {0} — all checked off.",
+      "Heute: {0} — erste Probestunde um {1} Uhr bei {2}.": "Today: {0} — first trial lesson at {1} with {2}.",
+      "Kein Vertrag": "No contract",
+      "Keine kommenden Ferien oder Feiertage eingetragen.": "No upcoming holidays or public holidays entered.",
+      "Lehrkraft": "Teacher",
+      "Lehrkraft anlegen": "Create teacher",
+      "Noch keine Lehrkraft angelegt.": "No teacher created yet.",
+      "Noch keine Probestunde gebucht — {0} sind im System.": "No trial lesson booked yet — {0} are in the system.",
+      "Nächste Probestunde: {0} bei {1}, {2}.": "Next trial lesson: {0} with {1}, {2}.",
+      "Probestunde buchen": "Book trial lesson",
+      "Probestundenzeit": "Trial lesson time",
+      "Stattgefunden, aber ohne Vertrag": "Took place, but no contract",
+      "Stattgefunden? Noch nicht markiert": "Took place? Not yet marked",
+      "Vergangen": "Past",
+      "Vertrag abgeschlossen": "Contract signed",
+      "Vertragsquote": "Contract rate",
+      "Zu jeder stattgefundenen Probestunde gibt es einen Vertrag oder noch keine.": "Every trial lesson that took place has a contract, or none yet.",
+      "inaktiv": "inactive",
+      "noch offen": "still open",
+      "{0} {1} — Probestunde als stattgefunden markiert": "{0} {1} — trial lesson marked as held",
+      "{0} {1} — Vertrag abgeschlossen": "{0} {1} — contract signed",
+      "✓ Hat stattgefunden": "✓ Took place",
+      "✓ Vertrag": "✓ Contract"
+    }
+  },
+  "v": 1
+}
